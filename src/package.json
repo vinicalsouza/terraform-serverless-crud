@@ -1,0 +1,1 @@
+{"description":"Lambda Node.js 20 com CRUD de ordens de serviço (tasks) no DynamoDB. O SDK for JavaScript v3 já vem embutido no runtime nodejs20.x, por isso não há dependências para instalar.","main":"index.js","name":"tasks-crud-lambda","private":true,"version":"1.0.0"}
