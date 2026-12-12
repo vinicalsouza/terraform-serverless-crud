@@ -1,0 +1,97 @@
+# Licença Proprietária — Forja Tech
+
+**© 2026 Vinícius Almendanha de Souza / Forja Tech — Todos os Direitos Reservados**
+São Roque/SP, Brasil.
+
+> Este é o texto-mestre de licença proprietária da Forja Tech. Ele acompanha,
+> como arquivo `LICENSE.txt` ou `LICENCA.txt`, os softwares, sites, kits,
+> códigos-fonte, textos e demais materiais autorais da Forja Tech. Ao adquirir,
+> baixar, instalar ou utilizar qualquer material coberto por esta licença,
+> você concorda integralmente com os termos abaixo.
+
+---
+
+## 1. Titularidade
+
+Todo o material coberto por esta licença — incluindo, sem limitação,
+código-fonte e código compilado/minificado, estrutura, textos, layout,
+logotipos, imagens e documentação — é obra original de **Vinícius Almendanha
+de Souza (Forja Tech)**, protegida pela legislação brasileira de direitos
+autorais (Lei nº 9.610/1998) e de software (Lei nº 9.609/1998), e por esta
+licença. Nenhum direito de propriedade é transferido ao usuário: o que se
+concede é apenas uma licença de uso, limitada e revogável em caso de
+descumprimento destes termos.
+
+## 2. Uso permitido
+
+- Usar o material nas atividades do **seu próprio negócio** (um negócio por
+  licença), por tempo indeterminado, nos seus próprios aparelhos.
+- Fazer cópias de segurança (backup) dos arquivos e dos dados gerados, para
+  uso próprio.
+- Personalizar, dentro das funções oferecidas pelo próprio material, os
+  dados, textos, logotipo e identidade visual do seu negócio.
+
+## 3. Uso proibido
+
+É expressamente proibido, sem autorização prévia e por escrito da Forja Tech:
+
+- **Copiar** o material, no todo ou em parte, além das cópias de segurança
+  previstas no item 2;
+- **Revender, sublicenciar, alugar, emprestar ou redistribuir** o material,
+  com ou sem modificações, de forma gratuita ou paga, em qualquer meio ou
+  plataforma;
+- **Disponibilizar** o material para download, uso ou acesso por terceiros
+  fora do seu próprio negócio;
+- Praticar **engenharia reversa, descompilação ou qualquer tentativa de
+  desbloquear, contornar ou remover limitações, proteções ou restrições**
+  técnicas do material (incluindo limites de versões de demonstração);
+- Utilizar o material, no todo ou em parte, para criar produto ou serviço
+  concorrente ou derivado destinado a terceiros;
+- **Remover, ocultar ou alterar** avisos de direitos autorais, marcas,
+  selos de autoria ou créditos da Forja Tech;
+- Permitir que terceiros façam qualquer dos atos acima.
+
+## 4. Responsabilidade do usuário pelo conteúdo inserido
+
+Nas ferramentas que geram documentos, páginas, orçamentos, arquivos ou
+qualquer saída a partir de dados inseridos pelo usuário:
+
+- O **usuário é o único responsável** pelos conteúdos, textos, marcas,
+  nomes, logotipos, imagens, preços e dados que inserir, e declara ter
+  direito de uso sobre tudo o que inserir;
+- A Forja Tech **não responde** por violações de direitos autorais, de
+  marca, de imagem ou de quaisquer direitos de terceiros decorrentes do
+  conteúdo inserido pelo usuário, nem pela exatidão dos documentos e
+  arquivos gerados a partir desses dados;
+- A guarda dos dados e dos backups gerados é responsabilidade do usuário.
+  Quando a ferramenta funciona localmente no aparelho do usuário, nenhum
+  dado é coletado ou transmitido à Forja Tech.
+
+## 5. Marcas de terceiros
+
+Marcas, nomes e serviços de terceiros citados no material (por exemplo,
+AWS, Amazon, Terraform, GitHub, WhatsApp) pertencem aos seus respectivos
+donos, não são licenciados por este documento e não implicam afiliação,
+patrocínio ou endosso.
+
+## 6. Garantias e responsabilidade
+
+O material é fornecido **"como está"**, sem garantias de qualquer tipo,
+expressas ou implícitas, incluindo adequação a uma finalidade específica ou
+ausência total de erros. Na máxima extensão permitida em lei, a Forja Tech
+não se responsabiliza por perdas ou danos decorrentes do uso ou da
+impossibilidade de uso do material, incluindo perda de dados por falta de
+backup.
+
+## 7. Vigência e violação
+
+Esta licença vigora enquanto o material for utilizado. A violação de
+qualquer termo encerra automaticamente a licença de uso, sem prejuízo das
+medidas judiciais e extrajudiciais cabíveis. Em caso de dúvida sobre usos
+não previstos, prevalece a interpretação mais restritiva em favor do
+titular dos direitos.
+
+---
+
+*Forja Tech — Vinícius Almendanha de Souza — São Roque/SP, Brasil.*
+*Texto-mestre v1.0 — 12/12/2026. Arquivo canônico: `~/workspace/governanca/licenca-proprietaria-forja-tech.md`.*
